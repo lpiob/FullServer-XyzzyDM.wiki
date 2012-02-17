@@ -1,1 +1,1 @@
-Welcome to the FullServer-XyzzyDM wiki!
+Zapraszamy wszystkich do uzupełniania Wiki tego projektu i dokumentowania różnych funkcji gamemodu.
