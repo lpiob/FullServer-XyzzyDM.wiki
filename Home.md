@@ -1,9 +1,12 @@
 Zapraszamy wszystkich do uzupełniania Wiki tego projektu i dokumentowania różnych funkcji gamemodu.
 
+[[Lista serwerów]] korzystających z gamemodu XyzzyDM.
 
-Podstrony:
+Opis poszczególnych podsystemów:
 
 [[TelePickups]] - pickupy przenoszące graczy, opis działania mechanizmu i lista komend do edycji tepi.
+
+[[ReturnPickups]] - automatyczny mechanizm pickupów umożliwiających powrót z interiorów.
 
 [[TeleCheckpoints]]
 
