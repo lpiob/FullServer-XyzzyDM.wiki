@@ -2,7 +2,7 @@ Zapraszamy wszystkich do uzupełniania Wiki tego projektu i dokumentowania róż
 
 [[Lista serwerów]] korzystających z gamemodu XyzzyDM.
 
-Opis poszczególnych podsystemów:
+### Opis poszczególnych podsystemów:
 
 [[TelePickups]] - pickupy przenoszące graczy, opis działania mechanizmu i lista komend do edycji tepi.
 
