@@ -3,7 +3,9 @@ Zapraszamy do wpisywania tu swoich serwerów, korzystających z opublikowanego g
 # FullServer
 
 Serwer, dla którego gamemod został oryginalnie zaprojektowany i na którym odbywa się rozwój najnowszej wersji.
+
 WWW: http://fullserver.eu/
+
 Adres serwera: 91.204.162.80:7777
 
 # FullFreeroam
