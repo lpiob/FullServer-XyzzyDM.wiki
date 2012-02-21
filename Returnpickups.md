@@ -10,6 +10,8 @@ Dobrze dodany repi może więc zastąpić setki [[telepickupów|TelePickups]] a 
 
 Informacja ta jest zapisywana podczas korzystania z [[telepickupów|TelePickups]]. Przy wejściu w każdy z nich, zapisywana jest pozycja gracza + odwrócony o 180 stopni kąt skierowania. Dodatkowo zapisywany jest interior, do którego zostanie przeniesiony gracz, aby uniknąć kolizji punktów wyjściowych.
 
+W przypadku gdy gracz wejdzie w returnpickup, a gamemod nie wie skąd gracz przyszedł - zostanie wyświetlona informacja "zamknięte".
+
 W związku z tym, repi można używać tylko w miejscach/interiorach, z których nie ma żadnych innych wyjść, nie ma żadnych innych repi oraz tepi.
 
 # Definiowanie REPI
