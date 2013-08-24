@@ -11,3 +11,5 @@ Zapraszamy wszystkich do uzupełniania Wiki tego projektu i dokumentowania róż
 [[TeleCheckpoints]]
 
 [[Domy]]
+
+[[Lista komend]]
