@@ -179,3 +179,6 @@
 * /addmipi
 * /tepitu
 * /addmapicon
+
+
+_Autor spisu: **KacperCL**_
