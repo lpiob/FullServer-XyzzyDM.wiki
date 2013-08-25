@@ -8,7 +8,7 @@ WWW: http://fullserver.eu/
 
 Adres serwera: samp.fullserver.eu
 
-# FullServer
+# Polski Extreme Serwer
 
 Serwer założony przez [PES]Kacper[CL] z 3 letnią historią
 
