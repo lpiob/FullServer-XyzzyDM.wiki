@@ -31,6 +31,8 @@
 * /invisible
 * /visible
 * /acolor
+* /evsp
+* /evtp
 
 ### Lista komend adminów oraz RCONów (level=2+)
 
