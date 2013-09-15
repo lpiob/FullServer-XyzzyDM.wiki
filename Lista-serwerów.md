@@ -12,6 +12,6 @@ Adres serwera: samp.fullserver.eu
 
 Serwer założony przez [PES]Kacper[CL] z 3 letnią historią
 
-WWW: http://pes.p.ht
+WWW: http://pesserver.ct8.pl
 
 Adres serwera: 188.165.20.11:3518
