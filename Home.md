@@ -13,3 +13,5 @@ Zapraszamy wszystkich do uzupełniania Wiki tego projektu i dokumentowania róż
 [[Domy]]
 
 [[Lista komend]]
+
+[[Naprawa polskich znaków]]
