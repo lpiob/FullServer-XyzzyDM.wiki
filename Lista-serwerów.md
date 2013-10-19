@@ -23,4 +23,5 @@ Adres serwera: 188.165.20.11:3518
 Serwer założony przez Virelox
 
 WWW: http://fullgaming.pl
+
 Adres serwera: samp.fullgaming.pl
