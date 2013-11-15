@@ -19,7 +19,7 @@ Adres serwera: 188.165.20.11:3518
 
 
 # Polski FullGaming.pl
-
+# Serwer używał gamemoda XyzzyDM aczkolwiek już nie używa
 Serwer założony przez Virelox
 
 WWW: http://fullgaming.pl
