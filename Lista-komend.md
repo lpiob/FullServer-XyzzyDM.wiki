@@ -1,6 +1,6 @@
 #Moderator
  
-/up - Podnosisz się
+*/up - Podnosisz się
 /zestaw - Zestaw broni
 /zestaw2 - zestaw broni
 /heal [ID] - Leczysz gracza o podanym ID
