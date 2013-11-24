@@ -117,3 +117,4 @@
 
 
 #Autor spisu komend Virelox
+#Autor pierwotnej wersji KacperCL
